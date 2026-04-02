@@ -33,6 +33,15 @@ Add to `openclaw.json`:
 }
 ```
 
+## ⚠️ Security
+
+Your NWC URL contains your wallet's **private key**. Anyone with this URL can spend your funds.
+
+- **NEVER** commit it to git or share it publicly
+- **ALWAYS** set spending limits in Alby Hub before use
+- Store it only in `openclaw.json` (not in code files)
+- Rotate the NWC URL immediately if you suspect it was leaked
+
 ## Gotchas
 - Always specify amount for zero-amount invoices
 - Use `result.invoice`, not `result.payment_request`
